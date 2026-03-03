@@ -12,7 +12,7 @@ public class CapitalizeProperName {
         StringBuilder sb = new StringBuilder(); // sử dụng stringBuilder để lưu giá trị
         
         for (int i =0; i< words.length; i++){
-        words[i] = words[i].substring(0,1).toUpperCase() + words[i].substring(1).toLowerCase(); 
+        words[i] = words[i].substring(0,1).toUpperCase() + words[i].substring(1).toLowerCase()
         //words[i].substring(0,1).toUpperCase() : dùng để lấy phần tử đầu tiên để viết hoa
         //words[i].substring(1).toLowerCase() : Các phần tử còn lại viết thường
         }
@@ -25,3 +25,5 @@ public class CapitalizeProperName {
         System.out.println("Chuoi sau khi sua chua: "+ sb.toString());
     }
 }
+
+
